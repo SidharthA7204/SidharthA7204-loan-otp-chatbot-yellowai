@@ -3,6 +3,10 @@
 ## 🚀 Project Overview
 This project is a chatbot built using Yellow.ai that handles loan inquiries with OTP-based authentication.
 
+##High-Level Architecture
+<img width="1536" height="1024" alt="ChatGPT Image Mar 25, 2026, 06_06_07 PM" src="https://github.com/user-attachments/assets/ff7005f1-3407-4385-8847-a335bb88a856" />
+
+
 ## 🔑 Features
 - Phone number & DOB validation
 - OTP authentication
